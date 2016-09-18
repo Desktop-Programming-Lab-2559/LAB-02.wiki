@@ -90,3 +90,10 @@
 
 ##คำถาม 
 1.	นักศึกษาพบปัญหาในกานคอมไพล์โปรแกรมหรือไม่ ถ้าเจอให้บอกที่ผิดและแนวทางการแก้ไข
+
+##อ้างอิง
+* [WNDCLASS structure](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633576(v=vs.85).aspx)
+* [Using Window Classes](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633575(v=vs.85).aspx)
+* [CreateWindow function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms632679(v=vs.85).aspx)
+* [LoadIcon function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms648072(v=vs.85).aspx)
+* [LoadCursor function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms648391(v=vs.85).aspx)
