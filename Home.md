@@ -112,9 +112,7 @@
 * [The WM_PAINT Message](https://msdn.microsoft.com/en-us/library/windows/desktop/dd145137(v=vs.85).aspx)
 * [WM_DESTROY message](https://msdn.microsoft.com/en-us/library/windows/desktop/ms632620(v=vs.85).aspx)
 * [DefWindowProc function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633572(v=vs.85).aspx)
-* []()
-* []()
-* []()
-* []()
+* [PostQuitMessage function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms644945(v=vs.85).aspx)
+ 
 
 
