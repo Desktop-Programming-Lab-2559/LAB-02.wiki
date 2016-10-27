@@ -15,6 +15,10 @@
 38      hInstance, // Application's instance handle
 39      NULL // Window-creation data
 40  );
+41
+42  /***************** 4. Display the window **********************/
+43  ShowWindow (hwnd, nCmdShow);
+44  UpdateWindow (hwnd);
 ```
 
 
