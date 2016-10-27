@@ -26,20 +26,6 @@
 24
 25  RegisterClass (&wc);
 26
-27  /***************** 3. Create window **********************/
-28  hwnd = CreateWindow (
-29      "MyWndClass", // WNDCLASS name
-30      "SDK Application", // Window title
-31      WS_OVERLAPPEDWINDOW, // Window style
-32      CW_USEDEFAULT, // Horizontal position
-33      CW_USEDEFAULT, // Vertical position
-34      CW_USEDEFAULT, // Initial width
-35      CW_USEDEFAULT, // Initial height
-36      HWND_DESKTOP, // Handle of parent window
-37      NULL, // Menu handle
-38      hInstance, // Application's instance handle
-39      NULL // Window-creation data
-40  );
 ```
 
 
