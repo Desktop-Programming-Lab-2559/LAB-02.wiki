@@ -43,5 +43,7 @@ typedef struct tagWNDCLASS {
   LPCTSTR   lpszClassName;
 } WNDCLASS, *PWNDCLASS;
 ```
-https://msdn.microsoft.com/en-us/library/windows/desktop/ms633576(v=vs.85).aspx
+
+ดูรายละเอียดเพิ่มเติมได้จาก [WNDCLASS structure](https://msdn.microsoft.com/en-us/library/windows/desktop/ms633576(v=vs.85).aspx)
+ 
 
