@@ -27,7 +27,21 @@
 25  RegisterClass (&wc);
 26
 ```
-
-
-
+##อธิบายโปรแกรม
+ ในโปรแกรมบรรทัดที่ 8  เราจะสร้างตัวแปร ```wc``` จาก struct ที่ชื่อ WNDCLASS ซึ่งมีรายละเอียดดังต่อไปนี้ 
+```c
+typedef struct tagWNDCLASS {
+  UINT      style;
+  WNDPROC   lpfnWndProc;
+  int       cbClsExtra;
+  int       cbWndExtra;
+  HINSTANCE hInstance;
+  HICON     hIcon;
+  HCURSOR   hCursor;
+  HBRUSH    hbrBackground;
+  LPCTSTR   lpszMenuName;
+  LPCTSTR   lpszClassName;
+} WNDCLASS, *PWNDCLASS;
+```
+https://msdn.microsoft.com/en-us/library/windows/desktop/ms633576(v=vs.85).aspx
 
